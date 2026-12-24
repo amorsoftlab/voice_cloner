@@ -1,0 +1,10 @@
+{
+  "name": "malayalam_old_man",
+  "ref_text": "തൂഫാൻ ദ നർക്കോ ഹണ്ടിന് ശേഷം, കേരള പോലീസും തദ്ദേശ സ്വയംഭരണ വകുപ്പും സംയുക്തമായി നടപ്പിലാക്കുന്ന ജനകീയ ലഹരിവിരുദ്ധ ക്യാമ്പയിനാണ് ഓപ്പറേഷൻ തൂഫാൻ തദ്ദേശം.",
+  "default_pitch": 0.0,
+  "language": "Malayalam",
+  "engine": "omnivoice",
+  "audio_file": "ref.wav",
+  "sample_rate": 24000,
+  "duration": 10.527
+}
